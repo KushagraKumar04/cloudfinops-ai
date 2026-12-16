@@ -13,3 +13,5 @@ AI-assisted FinOps platform for AWS and Azure. Investigates cost changes, detect
 ```bash
 npm install
 npm run dev
+
+THIS IS STILL NOT COMPLETE WORK IN PROGRESS
